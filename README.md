@@ -48,4 +48,4 @@ A prototype. Parking locations are fixed in the code, two of them have space lay
 
 ## Contributors
 
-Built as a team project by [Sujan Khatri](https://github.com/Sujan612) with contributors `sulakshya`,'bipul' and `saurya30`.
+Built as a team project by [Sujan Khatri](https://github.com/Sujan612) with contributors `sulakshya`,`bipul` and `saurya30`.
